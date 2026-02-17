@@ -1,0 +1,7 @@
+{
+  "name": "BS Express GPS Tracking System",
+  "description": "A high-performance GPS tracking and fleet management dashboard for cargo logistics, featuring real-time AI-powered insights and route monitoring.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
